@@ -4,55 +4,56 @@ sidebar:
   order: 1
 ---
 
-# Pengantar
 
-Perkuliahan di Fakultas Ilmu Komputer fokus membahas hal-hal fundamental
-yang harus dikuasai oleh seorang sarjana Ilmu Komputer. Sebagai contoh,
-kuliah Dasar-Dasar Pemrograman fokus kepada pengenalan "fundamental
-arms" untuk melakukan programming seperti konsep variable, loop,
-conditional, dan modular programming; dan kuliah Struktur Data dan
-Algoritma menekankan kepada konsep Abstract Data Type (ADT) dan melatih
-cara berpikir untuk menyelesaikan permasalahan komputasi menggunakan ADT
-tersebut. Namun ada isu penting lain atau topik yang bersifat "tools"
-yang jarang diajarkan di perkuliahan secara langsung dan lebih banyak
-diserahkan kepada mahasiswa untuk belajar dan eksplorasi secara mandiri.
-Topik tersebut termasuk (namun tidak terbatas pada) konsep filesystem,
-penggunaan command line, dan penggunaa alat versioning system. Pemahaman
-akan isu tersebut dan kemahiran dalam menggunakan tools tambahan
-tersebut akan membantu mahasiswa dalam menyelesaikan tugas dan proyek
-computing selama kuliah di Fasilkom dan tentunya berguna untuk karir
-setelah lulus.
 
-Proyek ini ditujukan untuk mengajarkan pembaca mengenai berbagai isu dan
-tools penting yang jarang diajarkan di kelas secara langsung namun
-sangat dibutuhkan bagi mahasiswa Fakultas Ilmu Komputer. Dengan proyek
-ini, diharapkan mahasiswa dapat menggunakan pengetahuan yang didapatkan
-serta tools penting tersebut agar lebih mudah memahami pembelajaran di
-dalam kelas. Tidak hanya itu, mahasiswa diharapkan dapat menggunakan
-tools tersebut dengan jauh lebih nyaman, sehingga tidak "kagok" saat
-terdapat kebutuhan yang membutuhkan tools tersebut.
+## Latar belakang
 
-## Topik
+Perkuliahan di Fasilkom UI fokus membekali mahasiswa dengan berbagai konsep
+fundamental dalam ilmu komputer, mulai dari pemrograman, struktur data, sistem operasi,
+hingga manajemen proyek. Namun, ada satu bagian penting yang jarang dibahas secara
+langsung dalam perkuliahan dan lebih banyak diserahkan kepada mahasiswa untuk
+belajar mandiri, yaitu kemahiran dalam menggunakan tools yang mereka gunakan sehari-hari.
+Dan hal tersebut mencakup berbagai hal, seperti command line, menggunakan text editor,
+memahami filesystem, memanfaatkan version control system, dan berbagai tools lainnya.
+
+Proyek ini diharapkan dapat mengajarkan (_but not limited to_) mahasiswa mengenai
+berbagai penggunaan tools dan workflow krusial yang jarang dibahas di perkuliah secara langsung.
+
+Termasuk juga, tetapi tidak utama, tools yang berbasis AI. Perlu dimengerti bahwa seiring
+berkembangnya teknologi, berbagai aspek dalam pengembangan perangkat lunak juga turut berubah.
+Bila digunakan secara tepat dan dipahami keterbatasan (fisik maupun etik), tools tersebut
+tentunya dapat memberikan manfaat yang besar bagi penggunanya.
+
+**This is the Way!**
+
+### Topik
 
 0. Pengantar
-1. Mesin Pencari
-2. Konsep Filesystem
-3. Command Line
-4. Git
-5. Mengenali Error
-6. SSH
+1. (dalam peninjauan ulang) Mesin Pencari
+2. (dalam peninjauan ulang) Konsep Filesystem
+3. (dalam peninjauan ulang) Command Line
+4. (dalam peninjauan ulang) Git
+5. (dalam peninjauan ulang) Mengenali Error
+6. (dalam peninjauan ulang) SSH
+7. (dalam proses penulisan) Pemrograman Agentik
+8. (dalam proses penulisan) _Packaging and Shipping_
+9. (dalam proses penulisan) _Licensing_
 
-## Mengenai Proyek
+### Mengenai _Missing Semester_
 
-Proyek "Missing Semester" di-_maintain_ oleh anggota dari [Kambi-ng](https://github.com/kambi-ng). Proyek ini menggunakan
-sistem dokumentasi [Docusaurus](https://docusaurus.io), dan kode sumber dari proyek ini ada di
-[repository github kami](https://github.com/kambi-ng/missing-semester).
+Proyek ini merupakan adaptasi dari ["The Missing Semester of Your CS Education"](https://missing.csail.mit.edu/),
+kelas terbuka yang digelar oleh MIT di masa _independent activities period_ mereka
+yang mengajarkan keterampilan praktis di bidang pengembangan perangkat lunak.
 
-Materi memiliki lisensi [CC BY-NC-SA](http://creativecommons.org/licenses/by-nc-sa/4.0/), sedangkan kode yang terkait
-dengan proyek memiliki MIT License.
+Sebelumnya proyek ini di-_maintain_ oleh anggota [Kambi-ng](https://github.com/kambi-ng).
 
-## Acknowledgement
+PIPL (Paguyuban Insinyur Perangkat Lunak) membuat _fork_ ini sebagai bentuk pengelanjutan dari kontribusi yang sudah diberikan oleh para anggota Kambi-ng
+setelah adanya "kurikulum" 2026 yang baru untuk Missing Semester dari MIT.
 
-Proyek ini mengambil inspirasi dari kelas ["The Missing Semester of Your CS Education"](https://missing.csail.mit.edu/),
-diajarkan oleh Anish Athalye, Jon Gjengset, dan Jose Javier Gonzalez Ortiz. Di mana topik-topik yang diambil adalah topik
-mendasar.
+Materi-materi pada situs ini dilisensikan di bawah [CC BY-NC-SA](http://creativecommons.org/licenses/by-nc-sa/4.0/),
+sedangkan _source code_ yang digunakan berada di bawah MIT License.
+
+### Acknowledgement
+
+- ["The Missing Semester of Your CS Education"](https://missing.csail.mit.edu/), oleh Anish Athalye, Jon Gjengset, dan Jose Javier Gonzalez Ortiz.
+- [Kambi-ng's Missing Semester](https://missing-semester.kambi.ng/), oleh anggota Kambi-ng.
