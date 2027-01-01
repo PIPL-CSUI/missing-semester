@@ -1,0 +1,75 @@
+---
+interface Props {
+	answers: string[];
+	correctAnswer: number;
+}
+
+const { answers, correctAnswer } = Astro.props;
+---
+
+<section class="quiz" data-quiz data-correct={correctAnswer}>
+	<h2>Quiz!</h2>
+	<div><slot /></div>
+	<div class="answers">
+		{answers.map((answer, index) => (
+			<button type="button" data-answer={index} class="answer">
+				{answer}<span data-result aria-live="polite"></span>
+			</button>
+		))}
+	</div>
+</section>
+
+<script>
+	document.addEventListener('click', (event) => {
+		const button = event.target instanceof Element
+			? event.target.closest<HTMLButtonElement>('[data-answer]')
+			: null;
+		if (!button) return;
+
+		const quiz = button.closest<HTMLElement>('[data-quiz]');
+		if (!quiz || quiz.dataset.answered) return;
+
+		quiz.dataset.answered = 'true';
+		const correctAnswer = Number(quiz.dataset.correct);
+		quiz.querySelectorAll<HTMLButtonElement>('[data-answer]').forEach((answer) => {
+			answer.disabled = true;
+			const isCorrect = Number(answer.dataset.answer) === correctAnswer;
+			if (isCorrect) answer.classList.add('correct');
+			const result = answer.querySelector('[data-result]');
+			if (isCorrect) result.textContent = ' ✔';
+			else if (answer === button) result.textContent = ' ✘';
+		});
+	});
+</script>
+
+<style>
+	.quiz {
+		padding: 1.5rem;
+		border: 2px solid var(--sl-color-accent);
+		border-radius: 1rem;
+	}
+
+	.answers {
+		display: grid;
+		gap: 0.5rem;
+		margin-top: 1rem;
+	}
+
+	.answer {
+		padding: 0.75rem;
+		border: 0;
+		border-radius: 0.5rem;
+		cursor: pointer;
+	}
+
+	.answer.correct {
+		background: var(--sl-color-accent);
+		color: var(--sl-color-text-invert);
+	}
+
+	@media (min-width: 768px) {
+		.answers {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+	}
+</style>

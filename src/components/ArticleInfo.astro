@@ -1,0 +1,35 @@
+---
+interface Props {
+	writer: string;
+	writerUrl?: string;
+	semester: number;
+	relevantSubjects?: string[];
+}
+
+const { writer, writerUrl, semester, relevantSubjects } = Astro.props;
+---
+
+<aside class="article-info">
+	<h2>Informasi Umum</h2>
+	<ul>
+		<li>Penulis: {writerUrl ? <a href={writerUrl}>{writer}</a> : writer}</li>
+		<li>Semester: {semester}</li>
+		{relevantSubjects && <li>
+			Mata kuliah yang relevan:
+			<ul>{relevantSubjects.map((subject) => <li>{subject}</li>)}</ul>
+		</li>}
+	</ul>
+</aside>
+
+<style>
+	.article-info {
+		margin-bottom: 1rem;
+		padding: 1rem;
+		border: 2px solid var(--sl-color-accent);
+		border-radius: 1rem;
+	}
+
+	.article-info h2 {
+		font-size: 1.25rem;
+	}
+</style>
