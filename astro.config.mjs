@@ -9,7 +9,7 @@ export default defineConfig({
 		starlight({
 			title: 'Missing Semester',
 			description: 'The supposedly missing semester of Your CS education.',
-			locales: { root: { label: 'Bahasa Indonesia', lang: 'id-ID' } },
+			locales: { root: { label: 'English', lang: 'en-AU' } },
 			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/PIPL-CSUI/missing-semester' }],
 			editLink: { baseUrl: 'https://github.com/PIPL-CSUI/missing-semester/edit/main/' },
 			sidebar: [
